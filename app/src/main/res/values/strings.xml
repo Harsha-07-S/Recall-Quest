@@ -19,8 +19,8 @@
     <string name="get_ready_for_the_ultimate_quest">Get Ready for the Ultimate Quest!</string>
     <string name="choose_level">Choose Level</string>
     <string name="time_30">Time : 30</string>
-    <string name="export_easy_mode_data">Easy Mode Data</string>
-    <string name="export_medium_mode_data">Medium Mode Data</string>
+    <string name="export_easy_mode_data">Easy Data</string>
+    <string name="export_medium_mode_data">Medium Data</string>
     <string name="bullet_points">
     &#8226; SQLite data needs root permission to be viewed.\n&#8226; .csv makes data accessible.\n&#8226; Easy to view and share.
 </string>
@@ -36,6 +36,9 @@
     <string name="just_left_bracket">Just left bracket</string>
     <string name="players_in_the_game">Players in the Game</string>
     <string name="name">Name</string>
+    <string name="view_easy_mode_data">View Easy Mode Data</string>
+    <string name="view_medium_mode_data">View Medium Mode Data</string>
+    <string name="enter_host_ip_address">Enter Host IP Address</string>
 
 
 </resources>

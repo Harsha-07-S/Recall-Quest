@@ -33,8 +33,8 @@ public class AfterStartButton extends AppCompatActivity {
         // Multiplayer button's click event
         multiplayerButton.setOnClickListener(v -> {
             v.startAnimation(AnimationUtils.loadAnimation(this, R.anim.button_scale));
-            Intent intent = new Intent(AfterStartButton.this, MultiplayerActivity.class);
-            startActivity(intent); // Navigate to MultiplayerActivity
+            Intent intent = new Intent(AfterStartButton.this, MultiplayerActivityPage.class);
+            startActivity(intent); // Navigate to MultiplayerActivityPage
         });
 
         // Statistics button's click event

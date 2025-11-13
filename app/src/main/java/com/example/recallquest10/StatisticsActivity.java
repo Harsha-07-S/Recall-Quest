@@ -2,6 +2,7 @@ package com.example.recallquest10;
 
 import android.Manifest;
 import android.content.ContentValues;
+import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
@@ -65,6 +66,21 @@ public class StatisticsActivity extends AppCompatActivity {
                 exportLatestTables(dbMedium.getReadableDatabase(), MEDIUM_MODE_FOLDER_NAME, "MediumMode");
             }
         });
+
+        Button viewEasyModeButton = findViewById(R.id.view_easy_mode_button);
+        viewEasyModeButton.setOnClickListener(v -> {
+            Intent intent = new Intent(this, ViewDataActivity.class);
+            intent.putExtra("mode", "Easy");
+            startActivity(intent);
+        });
+
+        Button viewMediumModeButton = findViewById(R.id.view_medium_mode_button);
+        viewMediumModeButton.setOnClickListener(v -> {
+            Intent intent = new Intent(this, ViewDataActivity.class);
+            intent.putExtra("mode", "Medium");
+            startActivity(intent);
+        });
+
     }
 
     // Check and request storage permission

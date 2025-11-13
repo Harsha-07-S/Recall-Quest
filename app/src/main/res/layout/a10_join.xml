@@ -62,4 +62,20 @@
         app:layout_constraintTop_toBottomOf="@+id/hostNameTextView"
         tools:ignore="TextSizeCheck" />
 
+    <EditText
+        android:id="@+id/ipEditText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="@string/enter_host_ip_address"
+        android:inputType="text"
+        android:minHeight="48dp"
+        android:textColorHint="#212121"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.565"
+        tools:ignore="Autofill" />
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>

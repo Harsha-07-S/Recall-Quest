@@ -8,6 +8,9 @@
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+
 
     <!-- Add these permissions -->
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
@@ -41,7 +44,7 @@
 
         <activity android:name=".AfterStartButton" />
         <activity android:name=".PracticeActivity" />
-        <activity android:name=".MultiplayerActivity" />
+        <activity android:name=".MultiplayerActivityPage" />
         <activity android:name=".StatisticsActivity" />
         <activity android:name=".EasyMode" />
         <activity android:name=".MediumMode" />
@@ -49,6 +52,10 @@
         <activity android:name=".HostActivity"/>
         <activity android:name=".JoinActivity"/>
         <activity android:name=".WaitingForHostActivity"/>
+        <activity android:name=".ViewDataActivity"/>
+        <activity android:name=".MultiplayerActivity"/>
+        <activity android:name=".GameActivity"/>
+
 
         <meta-data
             android:name="preloaded_fonts"

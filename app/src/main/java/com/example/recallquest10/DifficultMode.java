@@ -146,7 +146,7 @@ public class DifficultMode extends AppCompatActivity {
             final int index = i; // Create a final variable for use in the listener
             frontCards[i].setOnClickListener(v -> flipCard(index));
             backCards[i].setOnClickListener(v -> flipCard(index));
-            isFrontVisible[i] = true; // Initialize to show the front card
+            isFrontVisible[i] = true; // Initialize to show the front card+
         }
     }
 
